@@ -30,13 +30,13 @@ Next you will need to craft a redstone processor using one [redstone block](http
 
 When placing the redstone processor, the front port will be placed facing away from the player, similar to redstone repeaters and comparators.  Right click the processor to open up the processor’s GUI.  The current status of the processor is shown in the GUI along with an inventory slot to place the book and quill containing your program.
 
+![Redstone Processor GUI](http://i.imgur.com/kBOYQS4.png)
+
 You might want to read through the [Book and Quill](http://minecraft.gamepedia.com/Book_and_Quill) wiki to see what Minecraft offers.
 The books can be named in an [anvil](http://minecraft.gamepedia.com/Anvil) and signed to make them read only.
 Once a book and quill is signed, you can also copy them which could be a useful feature.
 However, you will most likely want to write your programs outside of Minecraft as book and quills do not allow the cursor to be moved away from the last character.
 Also, if you are having trouble copying and pasting a program into a book and quill, make sure it is small enough to fit onto one page.
 If the program doesn't fit on one page, nothing will happen when you try to paste it into the book and quill.
-
-![Redstone Processor GUI](http://i.imgur.com/kBOYQS4.png)
 
 The redstone processor will start executing your program immediately after placing the book and quill with your program into the GUI.  After the program is loaded the processor can now be used in your redstone circuits just like any other redstone block.
