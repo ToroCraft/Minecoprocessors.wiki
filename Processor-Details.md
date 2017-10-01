@@ -58,16 +58,28 @@ Put a zero value in corresponding low nibble bit to set a port as an output, or 
 * `JMP label` Jump
 * `JZ label` Jump if Zero 
 * `JNZ label` Jump if not Zero
+* `JC` Jump if Carry
+* `JNC` Jump if not Carry
+* `DJNZ` Decrement register, jump if not Zero
 * `CALL label` Call Subroutine
 * `RET` Return from a Subroutine
 * `CMP a, b` Compare (zero if same)
 * `SHL a` Shift Left
 * `SHR a` Shift Right
+* `SAL` Arithmetic Shift Left
+* `SAR` Arithmetic Shift Right
+* `ROR` Rotate Right
+* `ROL` Rotate Left
 * `PUSH a` Push to Stack
 * `POP a` Pop from Stack
 * `NOP` No Operation
 * `INC a` Increment by 1
 * `DEC a` Decrement by 1
+* `CLZ` Clear Zero Flag
+* `CLC` Clear Carry Flag
+* `SEZ` Set Zero Flag
+* `SEC` Set Carry Flag
+* `HLT` Halt the Processor
 * `WFE` Wait for Event (experimental)
 
 ## Larger Programs
