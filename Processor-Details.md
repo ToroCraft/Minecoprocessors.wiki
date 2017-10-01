@@ -20,15 +20,7 @@ Only the least significant bit is used when decided to power or not power the re
 
 ### I/O Ports
 
-There is one additional register, `ports`, that is used to set mode of the ports. There are three modes that the ports can be set to:  input, output or reset.
-
-#### Port Register Bit Mapping
-
-high nibble | low nibble
------------ | -----------
-pr’ pl’ pb’ pf’ | pr pl pb pf
-
-Put a zero value in corresponding low nibble bit to set a port as an output, or set it one to use it as an input port.  Set the corresponding bits in both the high and low nibble to use the port as a reset port.
+There are two additional registers, `ports` and `adc` that are used to control the mode of the ports. For more details about the ports refer to the [I/O Ports](https://github.com/ToroCraft/Minecoprocessors/wiki/I-O-Ports) Guide.
 
 ## Flags
 
