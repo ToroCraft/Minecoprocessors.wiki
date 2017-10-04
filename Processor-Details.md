@@ -79,7 +79,7 @@ There are two additional registers, `ports` and `adc` that are used to control t
 The book and quill can only have 14 lines per page with a limited space for each line.
 It can hold up to 50 pages, however, allow larger programs to be written when split up onto different pages.
 While all pages are merged together when a book and quill is loaded into a redstone processor, 
-it is a good idea to treat each page separately and reference them as subroutines using using the `call` and `ret` instructions.
+it is a good idea to treat each page separately and reference them as subroutines using the `call` and `ret` instructions.
 
 
 
